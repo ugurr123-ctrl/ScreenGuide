@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --color-tavriqelo-purple: #6D28D9;
+  --color-tavriqelo-purple-hover: #5B21B6;
+  --color-tavriqelo-purple-soft: #EDE9FE;
+  --color-tavriqelo-navy: #131A36;
+  --color-tavriqelo-muted: #565B73;
+  --color-tavriqelo-bg: #F8F7FC;
+  --color-tavriqelo-surface: #FFFFFF;
+  --color-tavriqelo-border: #E5E2F0;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #F8F7FC;
+    color: #131A36;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #6D28D9;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
